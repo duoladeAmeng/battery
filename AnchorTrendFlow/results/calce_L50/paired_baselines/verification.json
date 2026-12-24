@@ -1,0 +1,26 @@
+{
+  "runs": 180,
+  "replays": 360,
+  "replay_max_abs": 0.0,
+  "signature": {
+    "paired_curves.npz": "7f8f11841b3e21e67f2f5fdaadba19821ac10b2cfe8fb94af1495a7e611112ac",
+    "window_index.csv": "fe2cb01122a852173a903d3708ce0cf04655451c2da1978a4306832755f5fa5f"
+  },
+  "profiles": {
+    "DLinear": "avg7_0.005",
+    "iTransformer": "medium",
+    "TimeMixer": "mixed_1",
+    "PatchTST": "medium"
+  },
+  "horizons": [
+    10,
+    20,
+    30,
+    40
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ]
+}

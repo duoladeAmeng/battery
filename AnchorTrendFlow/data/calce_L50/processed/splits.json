@@ -1,0 +1,33 @@
+{
+  "version": "step04-v1",
+  "frozen_shanghai": "2026-10-13T13:45:12.955976+08:00",
+  "split": {
+    "train": [
+      "CS2_35",
+      "CS2_36"
+    ],
+    "val": [
+      "CS2_37"
+    ],
+    "test": [
+      "CS2_38"
+    ]
+  },
+  "label_rule": "finite extracted SOH; no charge_protocol_warning; not session_boundary_before; retain SOH>1 and statistical anomalies",
+  "raw_sha256": "aba13d12c65315c7faef7795b9160b33443876de61d079154707898246fa2294",
+  "labels_sha256": "1832c9b7cd35cf7a1c7c45c62421fcd8f9fd2b8d35c13b8b7fd4c10d9a14a82c",
+  "config_sha256": "928875cb843080081f2a44d8c3ea19250e7cbef139154cf3ded12757366289b7",
+  "label_counts": {
+    "size": {
+      "test": 1032,
+      "train": 1862,
+      "val": 1043
+    },
+    "sum": {
+      "test": 967,
+      "train": 1749,
+      "val": 982
+    }
+  },
+  "no_fitted_processing_yet": true
+}

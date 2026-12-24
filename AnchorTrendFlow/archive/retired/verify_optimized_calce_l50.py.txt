@@ -1,0 +1,61 @@
+"""Verify calibrated inference and write the improvement report."""
+from pathlib import Path
+import json
+import numpy as np
+import pandas as pd
+from train_calce import load_windows
+from anchortrendflow.calibrated_readout import CalibratedReadout
+
+ROOT=Path(__file__).resolve().parents[1]
+BASE=ROOT/"results/calce_L50"
+OUT=BASE/"optimized_refined"
+verified=0
+for h in (10,20,30,40):
+    readout=CalibratedReadout(OUT/f"head_H{h}.joblib")
+    for split in ("val","test"):
+        _,x,_,actual,*_=load_windows(BASE/"dataset",split,h)
+        for seed in (0,1,2):
+            original=np.load(BASE/"runs"/f"L50_H{h}_seed{seed}"/f"{split}_predictions.npz")
+            saved=np.load(OUT/f"L50_H{h}_seed{seed}"/f"{split}_predictions.npz")
+            predicted=readout(x,original["samples"])
+            np.testing.assert_allclose(predicted,saved["samples"],atol=2e-7)
+            np.testing.assert_array_equal(actual,saved["reference"])
+            rmse=float(np.sqrt(np.mean((100*(np.median(predicted,axis=0)-actual))**2)))
+            record=json.loads((OUT/f"L50_H{h}_seed{seed}"/f"{split}.json").read_text())
+            assert np.isclose(rmse,record["soh_rmse_percentage_points"],atol=1e-5)
+            verified+=1
+old=pd.read_csv(BASE/"summary.csv")
+new=pd.read_csv(OUT/"summary.csv")
+comparison=old.merge(new,on=["split","H"],suffixes=("_before","_after"))
+comparison["rmse_reduction_percent"]=100*(1-comparison.rmse_after/comparison.rmse_before)
+comparison.to_csv(OUT/"comparison.csv",index=False)
+selection=json.loads((OUT/"selection.json").read_text())
+lines=["# CALCE L50 模型改进实验","",
+"在原有三种子 AnchorTrendFlow 权重上增加验证集选择的轨迹校正器。校正器使用训练电池拟合，候选及融合权重按 CS2_37 验证集选择。最终方案保留全部 50 步主模型输入，短期校正器使用最近 20 步的九通道历史。","",
+"## 搜索与停止条件","",
+"每个预测长度比较原模型、持久性参考、30 个岭回归头和 18 个近邻回归头。回归头搜索历史长度 10、20、50，通道数 1 或 9。岭回归正则系数为 0.1、1、10、100、1000，近邻数为 3、10、30。首轮融合权重为 0.25、0.5、0.75、1，第二轮加入每个候选在验证集上的解析最优权重，范围为 [0,1]。","",
+"选择目标为三个种子中位数预测平均后在验证集上的 RMSE。表中指标则是逐种子 RMSE 的均值及标准差，两者计算口径不同。每个固定候选的连续权重已达到该验证目标的最小值，候选集合已全部评估，因此结束本轮搜索。最优范围限于这些校正器及融合权重，尚未证明架构或训练超参数的全局最优。","",
+"测试指标在候选选择完成后计算。此前会话和首轮搜索已经查看过测试结果，最终选择仍使用验证指标。验证集只有一块电池，多候选选择存在验证集过拟合风险。","",
+"## 最终配置","",
+"| 输出步数 | 校正参考 | 融合权重 |","|---|---|---:|"]
+for h,c in selection.items():
+    kind="最近20步、九通道、3近邻" if c["kind"]=="neighbors" else "最后观测 SOH"
+    lines.append(f"| {h} | {kind} | {c['weight']:.6f} |")
+lines+=["","融合后中心 = (1−权重) × 原模型中位数 + 权重 × 校正参考。全部采样轨迹平移到该中心，采样间距保持不变。","",
+"## 逐种子均值对比","","单位为 SOH 百分点。","",
+"| 集合 | 输出步数 | 原 RMSE | 改进 RMSE ± 标准差 | 改进 MAE | RMSE 降幅 |","|---|---:|---:|---:|---:|---:|"]
+for r in comparison.itertuples():
+    lines.append(f"| {r.split} | {r.H} | {r.rmse_before:.4f} | {r.rmse_after:.4f} ± {r.std:.4f} | {r.mae_after:.4f} | {r.rmse_reduction_percent:.1f}% |")
+lines+=["","四组最终测试 RMSE 均低于原模型和持久性基线。30 步首轮测试 RMSE 为 0.8821，最终验证优选方案为 0.9567，选择遵循验证集指标。40 步训练仅有 54 个窗口、测试仅有 26 个窗口，重叠窗口也具有相关性。","",
+"## 推理复用","",
+"从 head_H10.joblib、head_H20.joblib、head_H30.joblib 或 head_H40.joblib 加载对应校正器。输入历史须使用原实验 dataset/artifacts/preprocessing/normalizer.joblib 标准化，原模型采样须已完成 reference_transport 和反标准化，SOH 以比例表示。","",
+"~~~python",
+"from anchortrendflow.calibrated_readout import CalibratedReadout",
+"readout = CalibratedReadout('results/calce_L50/optimized_refined/head_H20.joblib')",
+"corrected_samples = readout(history, original_samples)",
+"~~~","",
+"优化入口为 scripts/optimize_calce_l50.py，复核入口为 scripts/verify_optimized_calce_l50.py。原主模型权重位于 results/calce_L50/runs，对应校正器、预测、配置及搜索记录位于本目录。","",
+f"已通过正常推理接口复核 {verified} 组保存预测，并重新计算 RMSE。"]
+(OUT/"report.md").write_text("\n".join(lines),encoding="utf-8")
+(OUT/"verification.json").write_text(json.dumps({"verified_predictions":verified,"checks":["inference equivalence","original labels","recomputed RMSE"]},indent=2))
+print(comparison[["split","H","rmse_before","rmse_after","rmse_reduction_percent"]].to_string(index=False))

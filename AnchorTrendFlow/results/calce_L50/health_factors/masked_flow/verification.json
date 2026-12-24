@@ -1,0 +1,122 @@
+{
+  "selected": "sparse_prior",
+  "training_runs": 48,
+  "checked_arrays": 120,
+  "max_replay_error": 0.0,
+  "matched_training_masks": true,
+  "prior_metrics_match": true,
+  "comparisons": {
+    "previous": {
+      "seed_wins": {
+        "rmse": 2,
+        "mae": 3
+      },
+      "horizon_wins": {
+        "rmse": 0,
+        "mae": 0
+      },
+      "macro": {
+        "rmse": 0.5329209362682319,
+        "mae": 0.37540413194069516
+      }
+    },
+    "masked": {
+      "seed_wins": {
+        "rmse": 8,
+        "mae": 7
+      },
+      "horizon_wins": {
+        "rmse": 3,
+        "mae": 3
+      },
+      "macro": {
+        "rmse": 0.5357875228361357,
+        "mae": 0.37780072755940075
+      }
+    },
+    "balanced": {
+      "seed_wins": {
+        "rmse": 9,
+        "mae": 9
+      },
+      "horizon_wins": {
+        "rmse": 3,
+        "mae": 3
+      },
+      "macro": {
+        "rmse": 0.5364258954039335,
+        "mae": 0.3786510542068747
+      }
+    },
+    "steps_control": {
+      "seed_wins": {
+        "rmse": 3,
+        "mae": 2
+      },
+      "horizon_wins": {
+        "rmse": 1,
+        "mae": 0
+      },
+      "macro": {
+        "rmse": 0.531268572257413,
+        "mae": 0.37378352472638265
+      }
+    },
+    "DLinear": {
+      "seed_wins": {
+        "rmse": 12,
+        "mae": 12
+      },
+      "horizon_wins": {
+        "rmse": 4,
+        "mae": 4
+      },
+      "macro": {
+        "rmse": 0.7499412934177939,
+        "mae": 0.5908807768962903
+      }
+    },
+    "iTransformer": {
+      "seed_wins": {
+        "rmse": 10,
+        "mae": 12
+      },
+      "horizon_wins": {
+        "rmse": 4,
+        "mae": 4
+      },
+      "macro": {
+        "rmse": 0.6776998158636712,
+        "mae": 0.5389491449140562
+      }
+    },
+    "TimeMixer": {
+      "seed_wins": {
+        "rmse": 11,
+        "mae": 12
+      },
+      "horizon_wins": {
+        "rmse": 4,
+        "mae": 4
+      },
+      "macro": {
+        "rmse": 0.7102174846858667,
+        "mae": 0.5487965466425864
+      }
+    },
+    "PatchTST": {
+      "seed_wins": {
+        "rmse": 11,
+        "mae": 12
+      },
+      "horizon_wins": {
+        "rmse": 4,
+        "mae": 4
+      },
+      "macro": {
+        "rmse": 0.720990063856563,
+        "mae": 0.5754304714604714
+      }
+    }
+  }
+}

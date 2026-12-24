@@ -1,0 +1,16 @@
+{
+  "selected": {
+    "DLinear": "avg7_0.005",
+    "iTransformer": "medium",
+    "TimeMixer": "mixed_1"
+  },
+  "candidate_runs": 144,
+  "shared_runs": 36,
+  "tested_new_runs": 72,
+  "arrays_matched": 240,
+  "replay_count": 144,
+  "max_abs_replay_error": 0.0,
+  "atf_reference_match": true,
+  "data_and_checkpoint_hashes_match": true,
+  "shared_banks_match": true
+}

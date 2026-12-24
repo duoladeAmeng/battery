@@ -1,0 +1,87 @@
+{
+  "model": "PatchTST",
+  "config": {
+    "task_name": "long_term_forecast",
+    "seq_len": 50,
+    "pred_len": 40,
+    "enc_in": 9,
+    "features": "MS",
+    "target": "SOH",
+    "d_model": 512,
+    "n_heads": 8,
+    "e_layers": 2,
+    "d_ff": 2048,
+    "patch_len": 16,
+    "stride": 8,
+    "factor": 1,
+    "dropout": 0.1,
+    "activation": "gelu",
+    "seed": 1,
+    "batch_size": 32,
+    "lr": 0.0001,
+    "epochs": 10,
+    "patience": 3,
+    "schedule": "type1",
+    "optimizer": "Adam",
+    "loss": "MSE"
+  },
+  "train_windows": 54,
+  "best_epoch": 3,
+  "trainable": 6436904,
+  "model_sha256": "5f6cbf8cec1981a1b0d6731dcb0e1f1b4731ecc81edc9076c51996bf3531503a",
+  "validation": {
+    "rmse": 0.7539210577732339,
+    "mae": 0.6070660409473237,
+    "bias": -0.13166857617241995
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "lr": 0.0001,
+      "train_mse": 0.14322690665721893,
+      "rmse": 1.0256568875087746,
+      "mae": 0.7404619526295435,
+      "bias": 0.4477788082190922
+    },
+    {
+      "epoch": 2,
+      "lr": 0.0001,
+      "train_mse": 0.09733876585960388,
+      "rmse": 0.790411513113004,
+      "mae": 0.6164203797067914,
+      "bias": 0.05251418976556687
+    },
+    {
+      "epoch": 3,
+      "lr": 5e-05,
+      "train_mse": 0.07058560103178024,
+      "rmse": 0.7539210577732339,
+      "mae": 0.6070660409473237,
+      "bias": -0.13166857617241995
+    },
+    {
+      "epoch": 4,
+      "lr": 2.5e-05,
+      "train_mse": 0.06238367035984993,
+      "rmse": 0.7561807325948144,
+      "mae": 0.6095256124223981,
+      "bias": -0.22174979959215438
+    },
+    {
+      "epoch": 5,
+      "lr": 1.25e-05,
+      "train_mse": 0.05881011113524437,
+      "rmse": 0.7632934742430266,
+      "mae": 0.6141417509033567,
+      "bias": -0.2700947863715036
+    },
+    {
+      "epoch": 6,
+      "lr": 6.25e-06,
+      "train_mse": 0.05780031904578209,
+      "rmse": 0.76974552830743,
+      "mae": 0.617690214088985,
+      "bias": -0.2994713612965175
+    }
+  ]
+}

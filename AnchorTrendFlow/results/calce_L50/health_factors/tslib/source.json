@@ -1,0 +1,54 @@
+{
+  "root": "E:\\CodeDir\\Time Series\\Time-Series-Library",
+  "files": {
+    "utils/masking.py": "c22de70ad076f4eeecc857aba984741da05da54375333399ff2742b041544986",
+    "layers/Embed.py": "0a29593e3796b5a3798bd3d37c1150fc2256c559abdee36e83eecd1a05787247",
+    "layers/StandardNorm.py": "42c0d7f8019d899e1dac23ffc81fd2e08763f7d824142a3e29842fc3847c5e15",
+    "layers/Autoformer_EncDec.py": "f69c563c6f7a59ed77769fa26380b583fe63e17a8deb5ee6573a923cccc7d8e7",
+    "layers/SelfAttention_Family.py": "0fea961b640b1a7db471df2e389abfb843ce8e5767aca5af141ee22dd43be66f",
+    "layers/Transformer_EncDec.py": "031b26a6ed774442bfb4cf316d4a605f7642cd652a4c2b82f5e3d1fcdc47b098",
+    "models/DLinear.py": "ca5dd503827fb4cc49ca4cf76ba5fba26ffe22a4e765c2c494590741359f33d5",
+    "models/iTransformer.py": "6de6b88dc0bfcaa36599c12626d611205acca7aa4d572f8da5a769ef7afee232",
+    "models/TimeMixer.py": "28352d1e7e8f1e7d67545cd5da5da34ab816310175c67502f5b8a2629a66bdbf"
+  },
+  "copies": {
+    "masking.py": "d2a2fa8f98b029a599e12b9b2ef3d1f02df926235c56e064b85baeae1efa7f9e",
+    "Embed.py": "876376c67d4b2e7011282be6dfeddfa5159f049112166e0c3858c5ab925a39a3",
+    "StandardNorm.py": "d104fe0ee734d3337d01c4fd146f00a6836c7c13a3ba427a67437c83e3f4ff1e",
+    "Autoformer_EncDec.py": "2bd23e13ee407c73c37bb14cba246d99ff9dbe98685a15cd8f53329f56428eea",
+    "SelfAttention_Family.py": "7a8a84c8b5f04bc560092cc467a3adb00645b728ed2758c1929c170784a5762c",
+    "Transformer_EncDec.py": "cce6f6c2131b788266e0b9f55a215c2f238fa7f00e7d8b88f3dd5c7f7108fcc8",
+    "DLinear.py": "23b56090edf99acf41b40698356cb06e718ae7ef0d69963e118a60414255981b",
+    "iTransformer.py": "a9110334dbae3e730d340781da853e883ad62c4649fe3f4a27820beda284229c",
+    "TimeMixer.py": "4c7cc197bb52b40d0d7a67ea891a90cf054cee675205514eda9f376514c369fe"
+  },
+  "classes": {
+    "utils/masking": [
+      "TriangularCausalMask"
+    ],
+    "layers/Embed": [
+      "DataEmbedding_inverted",
+      "DataEmbedding_wo_pos",
+      "TokenEmbedding",
+      "PositionalEmbedding",
+      "TimeFeatureEmbedding",
+      "TemporalEmbedding",
+      "FixedEmbedding"
+    ],
+    "layers/StandardNorm": [
+      "Normalize"
+    ],
+    "layers/Autoformer_EncDec": [
+      "moving_avg",
+      "series_decomp"
+    ],
+    "layers/SelfAttention_Family": [
+      "FullAttention",
+      "AttentionLayer"
+    ],
+    "layers/Transformer_EncDec": [
+      "Encoder",
+      "EncoderLayer"
+    ]
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "model": "AnchorTrendFlow",
+  "dataset": "CALCE CS2",
+  "data_root": "E:\\CodeDir\\BatteryDir\\Battery4\\AnchorTrendFlow",
+  "features": [
+    "SOH",
+    "HF1",
+    "HF2",
+    "HF3",
+    "HF4",
+    "HF5",
+    "HF6",
+    "HF7",
+    "HF8"
+  ],
+  "history_length": 16,
+  "future_length": 20,
+  "encoder": "multiscale_trend",
+  "zero_hf": false,
+  "target_mode": "delta",
+  "horizon_conditioning": true,
+  "increment_scale": null,
+  "train_batteries": [
+    "CS2_35",
+    "CS2_36"
+  ],
+  "val_batteries": [
+    "CS2_37"
+  ],
+  "test_batteries": [
+    "CS2_38"
+  ],
+  "train_windows": 149,
+  "epochs": 1,
+  "seed": 0,
+  "draws": 1,
+  "torch": "2.14.1+cu130",
+  "device": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "train_loss": [
+    0.5844682574272155
+  ],
+  "metrics": {
+    "val": {
+      "windows": 71,
+      "soh_rmse_percentage_points": 4.333815574645996,
+      "soh_mae_percentage_points": 3.4433584213256836,
+      "persistence_rmse_percentage_points": 1.1766786575317383,
+      "per_horizon_rmse_percentage_points": [
+        4.1961870193481445,
+        4.174869060516357,
+        4.244131088256836,
+        4.656031608581543,
+        3.974304676055908,
+        3.9759676456451416,
+        4.115348815917969,
+        4.896310806274414,
+        4.528865337371826,
+        4.054132461547852,
+        3.705991268157959,
+        3.9231927394866943,
+        4.385305404663086,
+        3.955049991607666,
+        4.443930625915527,
+        5.227550983428955,
+        5.350851535797119,
+        4.1392645835876465,
+        4.1818437576293945,
+        4.137930393218994
+      ]
+    },
+    "test": {
+      "windows": 75,
+      "soh_rmse_percentage_points": 4.488821506500244,
+      "soh_mae_percentage_points": 3.542872428894043,
+      "persistence_rmse_percentage_points": 1.3576980829238892,
+      "per_horizon_rmse_percentage_points": [
+        4.04440450668335,
+        4.255253314971924,
+        4.676716327667236,
+        4.2819342613220215,
+        4.542284965515137,
+        3.653693437576294,
+        3.97088623046875,
+        3.540809154510498,
+        4.57038688659668,
+        4.592578411102295,
+        4.754242420196533,
+        4.525994300842285,
+        4.244429588317871,
+        4.172067165374756,
+        5.126536846160889,
+        6.114079475402832,
+        4.864399433135986,
+        4.938563346862793,
+        4.389111518859863,
+        3.81626296043396
+      ]
+    }
+  }
+}

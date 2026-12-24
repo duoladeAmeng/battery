@@ -1,0 +1,29 @@
+{
+  "model_sha256": "c0bc84549d3eb12b6f163e14f441d8c7787224faca9ad06e2d006941c107a8bf",
+  "iid": {
+    "rmse": 0.8820578455924988,
+    "mae": 0.5756710171699524,
+    "bias": -0.25183096528053284,
+    "drift_only": {
+      "rmse": 0.8047864578390664,
+      "mae": 0.5329821540649372,
+      "bias": -0.18718004036132885
+    },
+    "windows": 71
+  },
+  "paired": {
+    "rmse": 0.8506782650947571,
+    "mae": 0.5458986759185791,
+    "bias": -0.25009027123451233,
+    "drift_only": {
+      "rmse": 0.8047864578390664,
+      "mae": 0.5329821540649372,
+      "bias": -0.18718004036132885
+    },
+    "windows": 71
+  },
+  "predictions": {
+    "test_iid.npz": "c3427bb222baab077d5ea174ae5b292886d51fd16db1a0b0a916c32f8ac9f0a9",
+    "test_predictions.npz": "92d4b6c31e77a6e2cddc2c098516ad5fec0ef6e03c7b87caf9d4bcbe394aa388"
+  }
+}

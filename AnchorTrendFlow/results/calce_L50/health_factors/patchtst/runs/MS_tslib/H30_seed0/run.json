@@ -1,0 +1,71 @@
+{
+  "model": "PatchTST",
+  "config": {
+    "task_name": "long_term_forecast",
+    "seq_len": 50,
+    "pred_len": 30,
+    "enc_in": 9,
+    "features": "MS",
+    "target": "SOH",
+    "d_model": 512,
+    "n_heads": 8,
+    "e_layers": 2,
+    "d_ff": 2048,
+    "patch_len": 16,
+    "stride": 8,
+    "factor": 1,
+    "dropout": 0.1,
+    "activation": "gelu",
+    "seed": 0,
+    "batch_size": 32,
+    "lr": 0.0001,
+    "epochs": 10,
+    "patience": 3,
+    "schedule": "type1",
+    "optimizer": "Adam",
+    "loss": "MSE"
+  },
+  "train_windows": 142,
+  "best_epoch": 1,
+  "trainable": 6406174,
+  "model_sha256": "5019b5a75eb3275362082f587c9b2a0a782b252015453019e158aab47a965de3",
+  "validation": {
+    "rmse": 0.8192870398333814,
+    "mae": 0.6508965374993496,
+    "bias": -0.17566306994912403
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "lr": 0.0001,
+      "train_mse": 0.11663036048412323,
+      "rmse": 0.8192870398333814,
+      "mae": 0.6508965374993496,
+      "bias": -0.17566306994912403
+    },
+    {
+      "epoch": 2,
+      "lr": 0.0001,
+      "train_mse": 0.05155551806092262,
+      "rmse": 1.0374774406288199,
+      "mae": 0.8154337295417577,
+      "bias": -0.5694778076286524
+    },
+    {
+      "epoch": 3,
+      "lr": 5e-05,
+      "train_mse": 0.048349037766456604,
+      "rmse": 1.0593936087980986,
+      "mae": 0.8393688312645167,
+      "bias": -0.6407660311037074
+    },
+    {
+      "epoch": 4,
+      "lr": 2.5e-05,
+      "train_mse": 0.044831033796072006,
+      "rmse": 1.0165448670788517,
+      "mae": 0.810161578199251,
+      "bias": -0.6203841348814834
+    }
+  ]
+}

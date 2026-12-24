@@ -1,0 +1,19 @@
+{
+  "selected": "medium",
+  "matched_data_hashes": true,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "windows": "Battery ID, forecast origin, all target cycles and all raw labels checked",
+  "prediction_files": 120,
+  "profiles": [
+    "PatchTST",
+    "PatchTST-S",
+    "AnchorTrendFlow",
+    "AnchorTrendFlow-strict",
+    "PatchTST-default"
+  ],
+  "patchtst_training_runs": 60
+}

@@ -1,0 +1,7 @@
+{
+  "rmse": 0.6748577592438028,
+  "mae": 0.5116168260574341,
+  "bias": -0.03363373279571533,
+  "prediction_sha256": "e14b63a3fa4256da6e05e8eb22ecdfc68effd2d25dc4ae0972eb56c952467444",
+  "model_sha256": "e8c7af1f0afeefda9fdf596ecd335ea03953b46edf9998c8c8e42026aca4cfea"
+}

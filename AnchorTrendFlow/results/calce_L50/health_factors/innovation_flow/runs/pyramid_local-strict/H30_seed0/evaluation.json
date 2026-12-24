@@ -1,0 +1,29 @@
+{
+  "iid": {
+    "rmse": 0.7833833694458008,
+    "mae": 0.5728825330734253,
+    "bias": -0.2780901789665222,
+    "drift_only": {
+      "rmse": 0.7709618482378159,
+      "mae": 0.5658168061207038,
+      "bias": -0.2543608263466046
+    },
+    "windows": 71
+  },
+  "paired": {
+    "rmse": 0.7645533680915833,
+    "mae": 0.5566710233688354,
+    "bias": -0.2703140377998352,
+    "drift_only": {
+      "rmse": 0.7709618482378159,
+      "mae": 0.5658168061207038,
+      "bias": -0.2543608263466046
+    },
+    "windows": 71
+  },
+  "model_sha256": "e442dc57bf62fab88606ab7eb20a9dd78fa07e0da763ee2c99ad290ca743b9ba",
+  "predictions": {
+    "test_iid.npz": "c0a9fa23eeff9c94a7b561c4c1b7b55cdfe7606491b7dd8c53f172d4c7a069e7",
+    "test_predictions.npz": "f2fd53d38f5d432f437964dcc19e1e49fa41ce73742fc8acbc3df10ef68656d0"
+  }
+}

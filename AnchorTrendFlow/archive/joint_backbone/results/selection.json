@@ -1,0 +1,8 @@
+{
+  "encoder": "attention",
+  "width": 32,
+  "epoch": 320,
+  "validation_macro_rmse": 0.9203560203313828,
+  "soh_scale": 0.07623194632518475,
+  "soh_mean": 0.887675327208058
+}

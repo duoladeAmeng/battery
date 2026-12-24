@@ -1,0 +1,6 @@
+{
+  "windows": 2008,
+  "completed_runs": 12,
+  "extra_repairs": 298,
+  "checks": "window shapes; consecutive cycles; finite history; original valid labels and anchors; causal extra repairs; training-only scaler; prediction shapes and metrics"
+}

@@ -1,0 +1,43 @@
+{
+  "selected": "relative@100",
+  "methods": [
+    "scaled1",
+    "scaled1_single",
+    "scaled1_strict",
+    "none",
+    "health",
+    "health_single",
+    "health_strict",
+    "relative@100",
+    "relative_single@100",
+    "relative_strict@100",
+    "none@100",
+    "spread@100",
+    "relative_legacy@100"
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "checkpoints": 156,
+  "evaluated_splits": [
+    "val",
+    "test"
+  ],
+  "checks": [
+    "selection hashes",
+    "model and sample hashes",
+    "bank tensors",
+    "origin cycles",
+    "target cycles",
+    "battery identity",
+    "measured labels",
+    "finite trajectories",
+    "metrics"
+  ],
+  "wins_vs_prior": {
+    "val": 8,
+    "test": 8
+  }
+}

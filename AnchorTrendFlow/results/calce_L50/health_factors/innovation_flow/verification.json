@@ -1,0 +1,42 @@
+{
+  "selected": "pyramid_local",
+  "data_hashes_match": true,
+  "original_checks": "origins, cells, target cycles, labels, prior metrics, predictions and bank hashes",
+  "trained": 120,
+  "tested": 60,
+  "patchtst_shared_runs": 12,
+  "wins_vs_patchtst_shared": {
+    "rmse": 11,
+    "mae": 12
+  },
+  "matches_per_seed": {
+    "rmse": 12,
+    "mae": 12
+  },
+  "max_replay_error": {
+    "val_H10_s0": 0.0,
+    "val_H10_s1": 0.0,
+    "val_H10_s2": 0.0,
+    "val_H20_s0": 0.0,
+    "val_H20_s1": 0.0,
+    "val_H20_s2": 0.0,
+    "val_H30_s0": 0.0,
+    "val_H30_s1": 0.0,
+    "val_H30_s2": 0.0,
+    "val_H40_s0": 0.0,
+    "val_H40_s1": 0.0,
+    "val_H40_s2": 0.0,
+    "test_H10_s0": 0.0,
+    "test_H10_s1": 0.0,
+    "test_H10_s2": 0.0,
+    "test_H20_s0": 0.0,
+    "test_H20_s1": 0.0,
+    "test_H20_s2": 0.0,
+    "test_H30_s0": 0.0,
+    "test_H30_s1": 0.0,
+    "test_H30_s2": 0.0,
+    "test_H40_s0": 0.0,
+    "test_H40_s1": 0.0,
+    "test_H40_s2": 0.0
+  }
+}

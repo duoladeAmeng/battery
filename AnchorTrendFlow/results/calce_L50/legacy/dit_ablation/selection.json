@@ -1,0 +1,21 @@
+{
+  "criterion": "mean validation RMSE over 4 horizons and 3 seeds",
+  "chosen": "support",
+  "validation_rmse": {
+    "support": 0.82229562352101,
+    "both": 0.8736678486069044,
+    "anchor": 0.8793960139155388,
+    "scale": 0.942664677898089,
+    "history_attention": 0.9663527781764666,
+    "base": 0.9790580570697784
+  },
+  "trainable_parameters": {
+    "base": 27361,
+    "anchor": 27361,
+    "scale": 27361,
+    "both": 27361,
+    "support": 27361,
+    "support_loss": 27361,
+    "history_attention": 28769
+  }
+}

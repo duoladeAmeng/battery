@@ -1,0 +1,16 @@
+{
+  "trained_runs": 48,
+  "replays": 96,
+  "max_abs": 0.0,
+  "validation_candidates": 270,
+  "lower_error": {
+    "test": {
+      "rmse": 12,
+      "mae": 12
+    },
+    "val": {
+      "rmse": 11,
+      "mae": 11
+    }
+  }
+}

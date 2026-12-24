@@ -1,0 +1,31 @@
+{
+  "windows": {
+    "L": 50,
+    "horizons": [
+      10,
+      20,
+      30,
+      40
+    ],
+    "stride": 1,
+    "allow_cross_segment": true
+  },
+  "raw_root": "E:/CodeDir/BatteryDir/dataset/CALCE",
+  "source_feature_sha256": "8efe83a35deb89b9be11b252da527affc022999dc1ccd2a898bad18468ac677c",
+  "source_labels_sha256": "1832c9b7cd35cf7a1c7c45c62421fcd8f9fd2b8d35c13b8b7fd4c10d9a14a82c",
+  "history_repair": "reuse archived causal features; additional forward hold at most 3 cycles within battery",
+  "labels": "unchanged valid observed SOH; valid measured anchor",
+  "normalizer": "unique training history rows across all horizons",
+  "split": {
+    "train": [
+      "CS2_35",
+      "CS2_36"
+    ],
+    "val": [
+      "CS2_37"
+    ],
+    "test": [
+      "CS2_38"
+    ]
+  }
+}

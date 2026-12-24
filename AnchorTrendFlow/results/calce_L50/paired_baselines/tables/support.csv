@@ -1,0 +1,9 @@
+pool,H,origins,valid_pairs,complete_windows,val_windows,test_windows
+complete,10,601,6010,601,266,225
+complete,20,297,5940,297,117,127
+complete,30,142,4260,142,61,71
+complete,40,54,2160,54,21,26
+shared,10,1073,8843,601,266,225
+shared,20,1082,15255,297,117,127
+shared,30,1082,19679,142,61,71
+shared,40,1082,22155,54,21,26

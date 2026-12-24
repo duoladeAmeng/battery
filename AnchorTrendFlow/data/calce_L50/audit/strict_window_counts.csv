@@ -1,0 +1,17 @@
+battery,split,L,H,max_segment,candidate_windows
+CS2_35,train,50,10,50,0
+CS2_35,train,50,20,50,0
+CS2_35,train,50,30,50,0
+CS2_35,train,50,40,50,0
+CS2_36,train,50,10,50,0
+CS2_36,train,50,20,50,0
+CS2_36,train,50,30,50,0
+CS2_36,train,50,40,50,0
+CS2_37,val,50,10,50,0
+CS2_37,val,50,20,50,0
+CS2_37,val,50,30,50,0
+CS2_37,val,50,40,50,0
+CS2_38,test,50,10,50,0
+CS2_38,test,50,20,50,0
+CS2_38,test,50,30,50,0
+CS2_38,test,50,40,50,0

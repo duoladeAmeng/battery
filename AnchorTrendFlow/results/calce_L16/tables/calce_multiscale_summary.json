@@ -1,0 +1,34 @@
+{
+  "val_soh": {
+    "rmse_pp": 1.1041973034540813,
+    "mae_pp": 0.8654801448186239
+  },
+  "val_multiscale_trend_zero_hf": {
+    "rmse_pp": 1.127963622411092,
+    "mae_pp": 0.9000196854273478
+  },
+  "val_multiscale_level": {
+    "rmse_pp": 0.803745448589325,
+    "mae_pp": 0.6336988011995951
+  },
+  "val_multiscale_trend": {
+    "rmse_pp": 0.799449602762858,
+    "mae_pp": 0.6188627481460571
+  },
+  "test_soh": {
+    "rmse_pp": 1.03675510485967,
+    "mae_pp": 0.8257190585136414
+  },
+  "test_multiscale_trend_zero_hf": {
+    "rmse_pp": 1.0164350867271423,
+    "mae_pp": 0.8117670814196268
+  },
+  "test_multiscale_level": {
+    "rmse_pp": 1.0235834916432698,
+    "mae_pp": 0.8609815041224161
+  },
+  "test_multiscale_trend": {
+    "rmse_pp": 0.8073588013648987,
+    "mae_pp": 0.6432643334070841
+  }
+}

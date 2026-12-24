@@ -1,0 +1,31 @@
+{
+  "complete": true,
+  "version": "step03-v1.1",
+  "config_sha256": "08c1890545a0d02a93e5c46f069d9b758028d99097bd97441dbf04ec06929374",
+  "started_shanghai": "2026-10-13T09:19:42.309152+08:00",
+  "interpreter": "E:\\CodeDir\\Battery2\\.venv\\Scripts\\python.exe",
+  "data_inventory_sha256": "79609811f81a102f8fd17d48e4b4b9a2c2eba41ab9298c3173fc065c35dbd242",
+  "cycle_inventory_sha256": "112dd6f38178c52e1d395179dddc025062bb495463d493b6c9306b926d42a19d",
+  "code_sha256": {
+    "src\\data\\parse_calce.py": "cb4c2804ce4ad0b60fd1d29c0ec5c339611bacda82b083ebbdfdd45b69c6fcc5",
+    "src\\data\\extract_features.py": "7398a1b39a3ca9b1941c3dab4435b4dc2891a63759a1b91b608381c4d1008c9d",
+    "scripts\\extract_calce.py": "ccd749a24377aff6a82c1a445951bf4a32e9147359cccd43d06a6a1feb8ce115"
+  },
+  "finished_shanghai": "2026-10-13T09:20:19.280346+08:00",
+  "counts": {
+    "CS2_35": 886,
+    "CS2_36": 976,
+    "CS2_37": 1043,
+    "CS2_38": 1032
+  },
+  "source_mappings": 4037,
+  "outputs": {
+    "CS2_35_raw_cycle_features.csv": "5b9b0ec74dea21b013df2b122694a84d7ad206475c2fd890e8381e0cf4dcbf22",
+    "CS2_36_raw_cycle_features.csv": "ffdbff4f9d2cab9b6d8fec0d4229617b7dff5b187d7324023e5263df3fc7c937",
+    "CS2_37_raw_cycle_features.csv": "f8edb41a677b92fd7fc351de3e16ca695cfb1aa8e8750d5b011ee8e97ad55d10",
+    "CS2_38_raw_cycle_features.csv": "e1d80dc65e4f110c7b0e3c67919bfa04f74b1a2099f7eea12c9e227604b97779",
+    "cycle_provenance.csv": "8f1c755c529129dfcc2de42243663f48543819a02a76eefc7c292a587436b02e",
+    "extraction_quality.csv": "44698fe78124a97347cc979bbe2bac924bc7cb7ab88ecca9bbcb81b32d4316cd",
+    "raw_cycle_features.csv": "aba13d12c65315c7faef7795b9160b33443876de61d079154707898246fa2294"
+  }
+}

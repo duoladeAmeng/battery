@@ -1,0 +1,78 @@
+{
+  "selected": "medium",
+  "criterion": "CS2_37 mean RMSE across horizons and seeds, then MAE",
+  "validation": {
+    "medium": {
+      "rmse": 0.6868760654045465,
+      "mae": 0.5558308515185818
+    },
+    "compact": {
+      "rmse": 0.702230129885422,
+      "mae": 0.5690877894028888
+    },
+    "short": {
+      "rmse": 0.725048083454695,
+      "mae": 0.5855049725528522
+    },
+    "tslib": {
+      "rmse": 0.7307242994698059,
+      "mae": 0.5867110600176187
+    }
+  },
+  "checkpoints": {
+    "runs/MS_compact/H10_seed0/model.pth": "473094cdaf41e1efb007b2611b11a578d6096fe4b72e3bd623d3830eecf70217",
+    "runs/MS_compact/H10_seed1/model.pth": "aa0d30bde141ca75debcb46ec069b5a651f2c186edf514941d8e32ca3485be81",
+    "runs/MS_compact/H10_seed2/model.pth": "1002f532036e0d2c2117dcab00380a24884506ca9e63bcc3ef3938f12fed003d",
+    "runs/MS_compact/H20_seed0/model.pth": "00d8c1615fc1dc93ee2cb02066a6f5704a7de254d3044726ab0c6972a673ebdc",
+    "runs/MS_compact/H20_seed1/model.pth": "9dba864b9199c86b06a6a8932ad11b692d68f89221d25b2bcbe2c55b9b1ed047",
+    "runs/MS_compact/H20_seed2/model.pth": "c575daf5be56f5eee1f3eaad20cdb168b5c035294a427c13325e13161bdce997",
+    "runs/MS_compact/H30_seed0/model.pth": "fad30e8b9e2e20f18ed6ca19525b1761a6c2bb1a98cab38ccac6cf20c097dd1e",
+    "runs/MS_compact/H30_seed1/model.pth": "a8213a852c48eac7a205f73896d7f97914698cf5e958da7957516180c266a749",
+    "runs/MS_compact/H30_seed2/model.pth": "edaedae152deaceab1c410623205d8fbffde407d9d591b5d4f2fc26ea9ab031c",
+    "runs/MS_compact/H40_seed0/model.pth": "f93e438ea68224f1fd9020ead7a92f2f3de2d6101c38bb506a3817d26659c0f2",
+    "runs/MS_compact/H40_seed1/model.pth": "5fd21b39a73dae6136125152dc92f827989478dfad67610f37f239e24b01c32f",
+    "runs/MS_compact/H40_seed2/model.pth": "5de7721a0d9936b9af99e5fc961c3d98e36cc9a4fd26e22989c489f21676a3bb",
+    "runs/MS_medium/H10_seed0/model.pth": "63b7be0c01e23415f449b146a8db2b7ebb0872122068489751e105e4cdfae303",
+    "runs/MS_medium/H10_seed1/model.pth": "fb97957f38191ef6963c75c1ce0dee38701662c201770965597b91450edca2a8",
+    "runs/MS_medium/H10_seed2/model.pth": "c7df45fa7d4386afd70694516be1a8667891eeb9218c8a27d1ddd56df2b0947c",
+    "runs/MS_medium/H20_seed0/model.pth": "114e2f9c23ea8feaa539775ed09570b1b26ecffb0e23f59709bdab797fad2773",
+    "runs/MS_medium/H20_seed1/model.pth": "be69add8465156140acbac50b13c06967fa297022a053d8ea56b9a599616c0e3",
+    "runs/MS_medium/H20_seed2/model.pth": "bb9de0359b266d25e76607d74df2e2487b4b8bd924d074e626d8f102e2966f9d",
+    "runs/MS_medium/H30_seed0/model.pth": "38d293be592a8fb2f69ad3cc2968385f97af89f2fb52975925134b846a9569e3",
+    "runs/MS_medium/H30_seed1/model.pth": "62d78532798e1b43e6c7d34d863a003fe656749c4aed6bce42a39d4cb4ef9062",
+    "runs/MS_medium/H30_seed2/model.pth": "4d7107d0c5a317ba4a2320ef6e377fcdab9b30564fb37bfec553019efc7ba8db",
+    "runs/MS_medium/H40_seed0/model.pth": "080645f50cb46163efa1f7b3758204137e45435f5bca7c4f9c40111fabcef902",
+    "runs/MS_medium/H40_seed1/model.pth": "e48c1d182b8a2b8dbfeffe0c4919d12e6e5cc059ac9fcd3aa9fb9e54d8932b47",
+    "runs/MS_medium/H40_seed2/model.pth": "1df089e54f9013095393a71e02bc9ae4d6c6dffbd8e1edbbf5156397feefe7db",
+    "runs/MS_short/H10_seed0/model.pth": "56281fb64cc78dd9c540a1ef42b8fefc9f363b175cb7432d0934819774824f91",
+    "runs/MS_short/H10_seed1/model.pth": "080a81496f6fc75fecb377289ee3992e535cff1c7468a801807df3daee200669",
+    "runs/MS_short/H10_seed2/model.pth": "9b99f98a7652fd34f824be6dabc4d5728ada02615c44c32c0e0c810a2146b921",
+    "runs/MS_short/H20_seed0/model.pth": "9c51645d4a4478e4085b4e1b35ac4f20ed13001be92d02ebc656b4a23144dfe2",
+    "runs/MS_short/H20_seed1/model.pth": "8830950b1fea3976c587da9951f4817f42089ff1500fad048a825caa0526f3e8",
+    "runs/MS_short/H20_seed2/model.pth": "e02bd3495a090dc5729128761f7faffed7c2f5c603a85beaa2bd11f91b18dd23",
+    "runs/MS_short/H30_seed0/model.pth": "15c6321c59ade8912779e96aa5898b93f1d3e623a27dd19893ecc8dac756b8ee",
+    "runs/MS_short/H30_seed1/model.pth": "7b0ca94669edbecee61f4cc127d443404baff3da2ff30dfda844564b6ae90f7b",
+    "runs/MS_short/H30_seed2/model.pth": "bd78b6f7872d2c0d6ca66f73ea315b086a08c06c9e6366f3bd8e566ab21c083d",
+    "runs/MS_short/H40_seed0/model.pth": "a08ac512a11cc72031eebd9885e25a31391c567eb2cbd57c082665e4921f3f04",
+    "runs/MS_short/H40_seed1/model.pth": "c9968eee5d3107828750fdf49b9678b830b824184a15a581b7ea1ab699eca539",
+    "runs/MS_short/H40_seed2/model.pth": "d377bf8b5447b4e149427c46b56cd393eaf4dbfef4a28022853cb7f94c2b9d28",
+    "runs/MS_tslib/H10_seed0/model.pth": "fbf4320a4dba1ed6df5e77186e93ed96b9687f364a095ad7e7d324db517bce0d",
+    "runs/MS_tslib/H10_seed1/model.pth": "c3f7a5edf3db402a2d8d5fa6ecb94b93ddb8c142c5381b8a6b45c17e83b33646",
+    "runs/MS_tslib/H10_seed2/model.pth": "9d7d86fc22bfee6ac2f1799f89a5e583b286da07d68310094b339b9624734981",
+    "runs/MS_tslib/H20_seed0/model.pth": "f044965a82d0383ed04166660a86da9d551da59813c14fef3b2e30d289ae0200",
+    "runs/MS_tslib/H20_seed1/model.pth": "6ac260fd031d95e313eb69d6ef39060680149bf1dfb24a9e300ee1419860be6d",
+    "runs/MS_tslib/H20_seed2/model.pth": "587b60d69d84879d08fce2dbfd6d9cdfdc72c3ce4bf879e4b1d0b6ea8c192146",
+    "runs/MS_tslib/H30_seed0/model.pth": "5019b5a75eb3275362082f587c9b2a0a782b252015453019e158aab47a965de3",
+    "runs/MS_tslib/H30_seed1/model.pth": "35cf634ba44f970e8cb9188ede1dd2c38e70dc373d3dc23903bbcbf663a9ba2a",
+    "runs/MS_tslib/H30_seed2/model.pth": "9a5225407cc213d74f57f0eef7b5da7457315d9fa38b1f10553504faf8dc8a45",
+    "runs/MS_tslib/H40_seed0/model.pth": "654cc9f048d8b3cc674988cb23b936d85377ae7f47cfb8d90bc8bf1ed63db1e1",
+    "runs/MS_tslib/H40_seed1/model.pth": "5f6cbf8cec1981a1b0d6731dcb0e1f1b4731ecc81edc9076c51996bf3531503a",
+    "runs/MS_tslib/H40_seed2/model.pth": "fef04d5de5f3ea433e758c761a60720918826b090c87e42853c5a42b34e2f6e9"
+  },
+  "data": {
+    "processed/window_index.csv": "fe2cb01122a852173a903d3708ce0cf04655451c2da1978a4306832755f5fa5f",
+    "processed/cleaned_cycle_features.csv": "5297f5f2c3243247f52823671be7393048188485f96d78212f8040a447ce985a",
+    "processed/evaluation_labels.csv": "1832c9b7cd35cf7a1c7c45c62421fcd8f9fd2b8d35c13b8b7fd4c10d9a14a82c",
+    "preprocessing/normalizer.joblib": "ce3c92d1cb20a7d963d02468eaa62a034a3931122a29e2a95e99caa444ca0245"
+  }
+}

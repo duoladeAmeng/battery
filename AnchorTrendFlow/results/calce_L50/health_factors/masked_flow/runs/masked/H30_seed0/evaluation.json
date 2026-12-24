@@ -1,0 +1,17 @@
+{
+  "iid": {
+    "rmse": 0.59897381067276,
+    "mae": 0.4177881181240082,
+    "bias": -0.19998474419116974,
+    "drift_only": {
+      "rmse": 0.5840269886440494,
+      "mae": 0.40338223104469206,
+      "bias": -0.18666131387516904
+    },
+    "windows": 71
+  },
+  "model_sha256": "f35d2c1e33ab5534517afbbcebd0bc8f00df78114b65494c4a31cb06eb73eed4",
+  "predictions": {
+    "test_iid.npz": "f45bb170b0e92b5e1e1d1a52d01b2b44c458c9519e4e13f56a73d4f65ca4f240"
+  }
+}
